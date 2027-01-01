@@ -1,0 +1,14 @@
+PLG-RELEASE-ARTIFACT-3
+ir.khalili.mesc
+owner-approved-public
+7804200691e8b862f8a6f5de9fcc4cae6b3a25e166e9e3879d1039c0d8fb4a0f
+89
+5.8
+v5.8-build89
+PLG-5.8-release.apk
+https://github.com/pipelinegachsaran-arch/plg_app_updates/releases/download/v5.8-build89/PLG-5.8-release.apk
+f48f5a138288c14fdfcc650cd537e42b75d48a1389c1343f38e2b4ac2e6a9998
+13838087
+1798832432
+1799436206
+IVXVRrkDUyrNKQbXO8tLy3suGknRhc2jQEu4vKFMdo28ckWp6HhmTEeJl/epLu86dLe/E1svruxVjof4QiD+Vxue5oEesN+pR/fYfPuV1iZ3firfk3FEDZT8vocUguN9U1w5qSwk+dM6bmXUqqKBk3A7G/JuSQUqRzC+Dif8bvQ75OOhtnjAiVsmTAGsojnb40vLSL7LIKmeZKn0akcrT5WgzwBaaFgiHnziVJU7Xdi3O6ifouVieDoo+cj9ytKPH6S1jk7HdUDGKrvrG0hOmzpdUtQBLmajK+VBk6qp7VzLQvfIIhyUnxbrDXdOMVDADXIA8STuiBxOV3SqanpObw==
